@@ -1,0 +1,222 @@
+@charset "UTF-8";
+
+/*
+GENERAL STYLING
+================================================ */
+html {
+    font-size: 100%;
+}
+body {
+	color: #fff;
+	font-family: sans-serif;
+}
+
+/*
+COMMON
+================================================ */
+.title {
+    font-family: write_dancing_font;
+    font-size: 7rem;
+    margin-bottom: 2rem;
+}
+p {
+    line-height: 1.7;
+    font-size: 1.125rem;
+}
+
+ .container {
+    overflow: auto;
+    scroll-snap-type: write_scroll_snap;
+    height: 100vh;
+}
+section {
+    height: 100vh;
+    scroll-snap-align: write_start_or_end;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+} 
+
+/*
+HERO
+================================================ */
+.hero {
+    background-image: url(../images/hero.png);
+    text-align: center;
+    padding-top: 10vh;
+}
+
+/*
+cantine_rose
+================================================ */
+.cantine_rose {
+    background-image: url(../images/cantine_rose.jpg);
+    display: flex;
+    align-items: center;
+}
+.wrapper {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.menu-list tr {
+    font-size: 1.125rem;
+    margin-bottom: .5rem;
+    line-height: 1.7;
+}
+.menu-list th {
+    font-weight: normal;
+}
+.menu-list td {
+    padding-left: 1rem;
+}
+
+/*
+twilight_sakae
+================================================ */
+.twilight_sakae {
+    background-image: url(../images/twilight_sakae.png);
+    display: flex;
+    align-items: center;
+}
+.wrapper {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.menu-list tr {
+    font-size: 1.125rem;
+    margin-bottom: .5rem;
+    line-height: 1.7;
+}
+.menu-list th {
+    font-weight: normal;
+}
+.menu-list td {
+    padding-left: 1rem;
+}
+
+/*
+weissbeeren
+================================================ */
+.weissbeeren {
+    position: relative;
+    background-image: url(../images/weissbeeren.jpg);
+    display: flex;
+    align-items: center;
+}
+.weissbeeren::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35); /* 数字を大きくするともっと暗くなる */
+}
+
+.weissbeeren .wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+.wrapper {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.menu-list tr {
+    font-size: 1.125rem;
+    margin-bottom: .5rem;
+    line-height: 1.7;
+}
+.menu-list th {
+    font-weight: normal;
+}
+.menu-list td {
+    padding-left: 1rem;
+}
+
+/*
+twilight_osu
+================================================ */
+.twilight_osu {
+    background-image: url(../images/twilight_osu.png);
+    display: flex;
+    align-items: center;
+}
+.wrapper {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.menu-list tr {
+    font-size: 1.125rem;
+    margin-bottom: .5rem;
+    line-height: 1.7;
+}
+.menu-list th {
+    font-weight: normal;
+}
+.menu-list td {
+    padding-left: 1rem;
+}
+
+/*
+MOBILE SIZE
+================================================ */
+@media (max-width: 700px) {
+    p {
+        padding: 0 1rem;
+    }
+    p,
+    .menu-list li {
+        font-size: 1rem;
+    }
+    .hero {
+        padding-top: 12vh;
+    }
+}
+/* 700px以下の場合、class名がtitleの部分の文字サイズを 4remになるように */
+@media (max-width: 700px){
+    .title{
+        font-size: 4rem;
+    }
+}
+
+.dancing{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* スクロールスナップの設定 */
+.container {
+  overflow: auto;
+  scroll-snap-type: y mandatory;
+  height: 100vh;
+}
+.area {
+  scroll-snap-align: start;
+  height: 90vh;
+}
+
+.contact-sns {
+    margin-top: 1.5rem;
+}
+
+.contact-sns a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact-sns img {
+    width: 32px;
+    height: 32px;
+    filter: brightness(0) invert(1);
+}
